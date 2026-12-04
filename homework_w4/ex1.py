@@ -1,6 +1,3 @@
-# Exercise 1: Complete the function
-
-
 def average_score(scores):
     """Return the average of the scores, or None if the list is empty."""
     if len(scores) == 0:

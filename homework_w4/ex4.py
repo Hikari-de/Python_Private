@@ -1,6 +1,3 @@
-# Exercise 4: Extension
-
-
 def calculate(a, b, operation):
     """Do a math operation on a and b.
 

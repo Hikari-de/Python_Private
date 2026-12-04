@@ -28,6 +28,6 @@ class Book:
 
 if __name__ == "__main__":
     a = Book("Python cơ bản", "Linh")
-    print(a.borrow())       # True
-    print(a.is_borrowed)    # True (property: no parentheses)
-    print(a.borrow())       # False
+    print(a.borrow())      
+    print(a.is_borrowed)   
+    print(a.borrow())      

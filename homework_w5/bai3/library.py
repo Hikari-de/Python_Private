@@ -4,8 +4,6 @@ class Book:
         self.title = title
         self.author = author
         self._borrowed = False
-        # Created inside __init__ so each book gets a separate list
-        # (a class-level list would be shared by all books)
         self._history = []
 
     @property
@@ -14,7 +12,6 @@ class Book:
 
     @property
     def history(self):
-        # Return a copy so outside code cannot modify the internal list
         return list(self._history)
 
     def describe(self):
@@ -24,14 +21,14 @@ class Book:
         if self._borrowed:
             return False
         self._borrowed = True
-        self._history.append("borrow")  # record successful actions only
+        self._history.append("borrow") 
         return True
 
     def return_book(self):
         if not self._borrowed:
             return False
         self._borrowed = False
-        self._history.append("return")  # record successful actions only
+        self._history.append("return")  
         return True
 
 
@@ -39,12 +36,12 @@ if __name__ == "__main__":
     a = Book("Python cơ bản", "Linh")
     b = Book("Git thực hành", "Hà")
 
-    print(a.borrow())        # True
-    print(a.borrow())        # False
-    print(b.is_borrowed)     # False -> b is unaffected by a
-    print(a.return_book())   # True
-    print(a.is_borrowed)     # False
-    print(a.return_book())   # False
+    print(a.borrow())      
+    print(a.borrow())      
+    print(b.is_borrowed)    
+    print(a.return_book())  
+    print(a.is_borrowed)  
+    print(a.return_book())   
 
-    print(a.history)         # ['borrow', 'return']
-    print(b.history)         # []
+    print(a.history)        
+    print(b.history)        
